@@ -1,0 +1,9 @@
+Variável,Categorias,Valores
+sex,2,"Female, Male"
+region,5,"Midwest, Northeast, Southeast, Southwest, West"
+income_level,3,"High, Low, Middle"
+smoking_status,3,"Current, Former, Never"
+alcohol_intake,3,"Heavy, Moderate, Non-drinker"
+physical_activity,4,"Active, Light, Sedentary, Very Active"
+resting_ecg,3,"Left Ventricular Hypertrophy, Normal, ST-T Abnormality"
+st_slope,3,"Downsloping, Flat, Upsloping"

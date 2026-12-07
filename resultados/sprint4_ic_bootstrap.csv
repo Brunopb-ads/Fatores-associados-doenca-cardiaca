@@ -1,0 +1,4 @@
+Modelo,Acurácia,Acurácia IC95 inf,Acurácia IC95 sup,AUC,AUC IC95 inf,AUC IC95 sup
+Árvore de Decisão,0.7366,0.7304,0.7429,0.808,0.8018,0.8146
+Random Forest,0.7633,0.7576,0.7694,0.8388,0.8335,0.8448
+Regressão Logística,0.7688,0.763,0.7747,0.8483,0.8428,0.8538

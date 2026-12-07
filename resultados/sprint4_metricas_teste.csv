@@ -1,0 +1,7 @@
+Modelo,Versão,Acurácia,Precisão,Recall,F1,AUC,VN,FP,FN,VP
+Árvore de Decisão,Padrão (Sprint 3),0.6683,0.6319,0.6344,0.6332,0.6653,7400,3230,3195,5545
+Árvore de Decisão,Otimizado,0.7366,0.7214,0.6779,0.699,0.808,8342,2288,2815,5925
+Random Forest,Padrão (Sprint 3),0.7603,0.7516,0.7001,0.725,0.8346,8608,2022,2621,6119
+Random Forest,Otimizado,0.7633,0.7516,0.7103,0.7304,0.8388,8578,2052,2532,6208
+Regressão Logística,Padrão (Sprint 3),0.7687,0.7548,0.722,0.738,0.8483,8580,2050,2430,6310
+Regressão Logística,Otimizado,0.7688,0.755,0.722,0.7381,0.8483,8582,2048,2430,6310

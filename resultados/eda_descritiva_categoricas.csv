@@ -1,0 +1,9 @@
+variavel,n_categorias,moda,distribuicao
+sex,2,Male,Male: 55.1%; Female: 44.9%
+region,5,Southeast,Southeast: 25.1%; Midwest: 22.0%; Northeast: 18.1%; West: 17.9%; Southwest: 17.0%
+income_level,3,Middle,Middle: 45.0%; Low: 30.2%; High: 24.9%
+smoking_status,3,Never,Never: 61.9%; Former: 24.2%; Current: 13.8%
+alcohol_intake,3,Moderate,Moderate: 48.1%; Non-drinker: 37.9%; Heavy: 14.1%
+physical_activity,4,Sedentary,Sedentary: 29.5%; Light: 28.3%; Active: 24.5%; Very Active: 17.7%
+resting_ecg,3,Normal,Normal: 46.1%; ST-T Abnormality: 35.4%; Left Ventricular Hypertrophy: 18.5%
+st_slope,3,Upsloping,Upsloping: 43.0%; Flat: 38.5%; Downsloping: 18.5%

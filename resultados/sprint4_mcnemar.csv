@@ -1,0 +1,4 @@
+Comparação,Só o 1º acerta,Só o 2º acerta,p-valor
+Regressão Logística × Random Forest,708,602,0.0037
+Regressão Logística × Árvore de Decisão,1697,1072,1.06e-32
+Random Forest × Árvore de Decisão,1459,940,2.48e-26

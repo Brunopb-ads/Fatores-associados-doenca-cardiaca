@@ -1,0 +1,9 @@
+Atributo A,Atributo B,r
+hypertension,resting_bp,0.637
+exercise_angina,st_depression,0.592
+age,max_heart_rate,-0.579
+diabetes,fasting_blood_sugar,0.535
+age,st_depression,0.38
+age,resting_bp,0.37
+age,hypertension,0.34
+age,hrv_score,-0.26

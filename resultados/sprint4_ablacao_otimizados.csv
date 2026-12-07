@@ -1,0 +1,7 @@
+Modelo,Cenário,Acurácia,F1,AUC
+Regressão Logística,Somente sono + estresse,0.5574,0.2596,0.5581
+Regressão Logística,Todos menos sono e estresse,0.7632,0.7312,0.8407
+Regressão Logística,Todos os atributos,0.7688,0.7381,0.8483
+Random Forest,Somente sono + estresse,0.5521,0.3082,0.5427
+Random Forest,Todos menos sono e estresse,0.7562,0.7222,0.8335
+Random Forest,Todos os atributos,0.7633,0.7304,0.8388

@@ -1,0 +1,4 @@
+Comparação (AUC),Diferença média,IC95 inf,IC95 sup
+Regressão Logística − Random Forest,0.0095,0.0077,0.0113
+Regressão Logística − Árvore de Decisão,0.0403,0.0364,0.0437
+Random Forest − Árvore de Decisão,0.0308,0.0275,0.0337

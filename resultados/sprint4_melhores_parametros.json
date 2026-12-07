@@ -1,0 +1,30 @@
+{
+  "dt": {
+    "parametros": {
+      "max_depth": 12,
+      "min_samples_leaf": 200
+    },
+    "cv3_auc": 0.8086,
+    "cv3_f1": 0.7018,
+    "cv3_acc": 0.735
+  },
+  "lr": {
+    "parametros": {
+      "C": 0.1
+    },
+    "cv3_auc": 0.852,
+    "cv3_f1": 0.742,
+    "cv3_acc": 0.7728
+  },
+  "rf": {
+    "parametros": {
+      "n_estimators": 200,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": null
+    },
+    "cv3_auc": 0.8411,
+    "cv3_f1": 0.7275,
+    "cv3_acc": 0.7623
+  }
+}

@@ -1,0 +1,7 @@
+Base,Modelo,Acurácia,Precisão,Recall,F1,AUC
+Original,Árvore de Decisão,0.6599,0.6312,0.63,0.6306,0.6577
+Original,Random Forest,0.7634,0.7573,0.7159,0.7361,0.8425
+Original,Regressão Logística,0.7742,0.7663,0.7338,0.7497,0.8546
+Pré-processada,Árvore de Decisão,0.6683,0.6319,0.6344,0.6332,0.6653
+Pré-processada,Random Forest,0.7603,0.7516,0.7001,0.725,0.8346
+Pré-processada,Regressão Logística,0.7687,0.7548,0.722,0.738,0.8483
