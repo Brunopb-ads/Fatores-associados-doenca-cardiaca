@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35987362/README.md)
 # Fatores associados à doença cardíaca (sono, estresse e aprendizado de máquina)
 
 Trabalho Interdisciplinar I – Sistemas Inteligentes · Ciência de Dados, PUC Minas (Praça da Liberdade)
@@ -54,3 +53,5 @@ python codigo/sprint4_modelos.py tudo     # 5. busca de hiperparâmetros, avalia
 ## Integrantes
 
 Arthur Pires Farnetti · Bruno Pereira Barros · Laura Felippetto Nani · Millena Ribeiro de Amorim Honorato · Wander Buzatti Sfredo Santos
+
+[Dowload README.md](https://github.com/user-attachments/files/35987362/README.md)
