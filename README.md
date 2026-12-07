@@ -1,0 +1,2 @@
+# An-lise-de-fatores-associados-previs-o-de-doen-as-card-acas-por-meio-de-aprendizado-de-m-quina
+As doenças cardiovasculares estão entre as principais causas de morte no mundo, e a literatura associa a duração do sono e o estresse a maior risco cardiovascular. Este trabalho investiga como as horas de sono e o nível de estresse se associam à presença de doença cardíaca e em que medida esses atributos interferem.
